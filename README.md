@@ -1,6 +1,9 @@
 # Codio
 
 个人 AI 电台 — PWA 前端 + Node 中枢。
+<img width="936" height="1324" alt="image" src="https://github.com/user-attachments/assets/b0e71bd5-d677-416a-be53-0ffed2b12335" />
+<img width="890" height="1336" alt="image" src="https://github.com/user-attachments/assets/d014f1cc-7550-420a-b537-69968442eb92" />
+
 
 ## 快速开始
 
