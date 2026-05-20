@@ -1,0 +1,9 @@
+{
+  "now": {
+    "track": null,
+    "playing": false,
+    "positionSec": 0,
+    "queue": []
+  },
+  "plans": {}
+}

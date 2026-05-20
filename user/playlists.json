@@ -1,0 +1,59 @@
+{
+  "playlists": [
+    {
+      "name": "台湾·深夜独白",
+      "mood": "taiwan indie, literary, late night",
+      "when": "22:00+ or user tired",
+      "tracks": [
+        "张悬 - 喜欢",
+        "张悬 - 宝贝",
+        "安溥 - 最好的时光",
+        "陈绮贞 - 旅行的意义"
+      ]
+    },
+    {
+      "name": "张雨生·抒情黄金",
+      "mood": "classic taiwan ballad, emotional",
+      "when": "user wants classic or 怀旧",
+      "tracks": [
+        "张雨生 - 大海",
+        "张雨生 - 天天想你",
+        "张雨生 - 口是心非",
+        "张惠妹 - 听海"
+      ]
+    },
+    {
+      "name": "吴青峰与苏打绿",
+      "mood": "qingfeng, sodagreen",
+      "when": "user mentions 吴青峰 or 苏打绿",
+      "tracks": [
+        "苏打绿 - 小情歌",
+        "苏打绿 - 无与伦比的美丽",
+        "吴青峰 - 起风了",
+        "吴青峰 - 太空人"
+      ]
+    },
+    {
+      "name": "安溥·张悬 时光",
+      "mood": "anpu deserts",
+      "when": "deep talk, 张悬 or 安溥",
+      "tracks": [
+        "安溥 - 亲爱的你还不知道",
+        "张悬 - 关于我爱你",
+        "张悬 - 模样",
+        "安溥 - 小小的太阳"
+      ]
+    },
+    {
+      "name": "台湾·新世代",
+      "mood": "lighter taiwan indie pop",
+      "when": "weekend or mood up",
+      "tracks": [
+        "告五人 - 带我去找夜生活",
+        "卢广仲 - 我爱你",
+        "魏如萱 - 还是要幸福",
+        "田馥甄 - 你就不要想起我"
+      ]
+    }
+  ]
+}

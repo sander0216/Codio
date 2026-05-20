@@ -1,0 +1,22 @@
+{
+  "name": "codio",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n web,api,ncm -c cyan,magenta,yellow \"npm run dev -w web\" \"npm run dev -w server\" \"npm run ncm:serve\"",
+    "dev:web": "npm run dev -w web",
+    "dev:server": "npm run dev -w server",
+    "ncm": "npm run ncm:serve",
+    "ncm:serve": "PORT=3001 node ./node_modules/NeteaseCloudMusicApi/app.js",
+    "ncm:docker": "docker compose up -d ncm",
+    "ncm:stop": "docker compose stop ncm",
+    "ncm:logs": "docker compose logs -f ncm"
+  },
+  "workspaces": [
+    "web",
+    "server"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "NeteaseCloudMusicApi": "^4.32.0"
+  }
+}
